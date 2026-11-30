@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryddeapp</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🧹 Ryddeapp</h1>
+    <p>Hold oversikt over husarbeidet og samle poeng sammen som familie!</p>
+    <div id="serverStatus">Tilkobling: Sjekker...</div>
+  </header>
+
+  <main>
+    <!-- POENG-SYSTEM SEKSJON -->
+    <section class="points-section">
+      <h2>🏆 Poengoversikt</h2>
+      
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-num" id="totalPoints">0</span>
+          <span class="stat-label">Totalt opptjente poeng</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" id="totalChoresCount">0</span>
+          <span class="stat-label">Oppgaver fullført</span>
+        </div>
+      </div>
+
+      <div class="leaderboard-title">Familierangering (Leaderboard)</div>
+      <div id="leaderboardList">
+        <p class="note">Laster poengtavle...</p>
+      </div>
+    </section>
+
+    <!-- REGISTRER HUSARBEID -->
+    <section>
+      <h2>📝 Registrer husarbeid</h2>
+      
+      <div class="form-group">
+        <label for="userSelect">Hvem utførte oppgaven?</label>
+        <select id="userSelect" disabled>
+          <option>Laster familiemedlemmer...</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="choreSelect">Velg oppgave</label>
+        <select id="choreSelect" disabled>
+          <option>Laster oppgaver...</option>
+        </select>
+      </div>
+
+      <button type="button" id="registerBtn" disabled>Registrer oppgave & få poeng 🎉</button>
+
+      <div id="feedback" class="feedback-box"></div>
+    </section>
+
+    <!-- TILGJENGELIGE OPPGAVER -->
+    <section>
+      <h2>📋 Tilgjengelige oppgaver</h2>
+      <ul id="choreList">
+        <li>Laster oppgaver fra databasen...</li>
+      </ul>
+
+      <!-- Ekstra: Legg til ny oppgave -->
+      <details>
+        <summary>➕ Legg til en ny oppgave</summary>
+        <form id="addChoreForm">
+          <div class="form-group">
+            <label for="newChoreName">Oppgavenavn</label>
+            <input type="text" id="newChoreName" placeholder="F.eks. Tørke støv" required>
+          </div>
+          <div class="form-group">
+            <label for="newChorePoints">Poeng</label>
+            <input type="number" id="newChorePoints" value="15" min="1" max="100" required>
+          </div>
+          <div class="form-group">
+            <label for="newChoreDesc">Beskrivelse</label>
+            <input type="text" id="newChoreDesc" placeholder="Kort beskrivelse av oppgaven">
+          </div>
+          <button type="submit" style="background: #2c4e38;">Opprett oppgave</button>
+        </form>
+      </details>
+    </section>
+
+    <!-- UTFØRTE OPPGAVER -->
+    <section>
+      <h2>✅ Utførte oppgaver (Historikk)</h2>
+      <div id="completedList">
+        <p class="note">Laster utførte oppgaver...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+</body>
+</html>

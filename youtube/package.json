@@ -1,0 +1,19 @@
+{
+  "name": "musicfinder",
+  "version": "1.0.0",
+  "description": "Eksempelprosjekt med Node, Express, SQLite og vanilla JavaScript",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

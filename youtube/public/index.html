@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music finder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="/YouTube.ico">
+</head>
+
+<body>
+    <main class="page-shell">
+        <header class="page-header">
+            <p class="eyebrow">MusicFinder</p>
+            <h1>Music Finder</h1>
+            <p class="intro">Search artists and songs, then narrow the results by genre.</p>
+        </header>
+
+        <form id="search-form" class="search-panel">
+            <label class="search-field">
+                <span>Search</span>
+                <input id="search-input" name="q" type="search" placeholder="Artist or song title" autocomplete="off">
+            </label>
+            <label class="search-field">
+                <span>Genre</span>
+                <select id="genre-select" name="genre">
+                    <option value="">All genres</option>
+                </select>
+            </label>
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+        <section id="results" class="results" aria-live="polite"></section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

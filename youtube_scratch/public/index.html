@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YoutubeFinder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>MusicFinder</h1>
+   <section class="card"> 
+    <h2>registrer ny artist</h2>
+    <form id="artist-form">
+        <label>
+            navn <input type="text" id="artist_name" name="name" required>
+            </label>
+            <label>
+                land <input type="text" id="artist_country" name="country">
+            </label>
+            <label>
+                beskrivelse <textarea id="artist_description" name="description"></textarea>
+            </label>
+            <button type="submit">
+                lagre artist
+            </button>
+            </form>
+            <p id="artist-message"></p>
+   </section>
+    
+    <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+
+ 
+CREATE TABLE IF NOT EXISTS task (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    points INTEGER NOT NULL,
+    description varchar(255) 
+);
+ 
+
+CREATE TABLE IF NOT EXISTS user (
+    ID INTEGER PRIMARY KEY AUTOINCREMENT,
+    username TEXT NOT NULL,
+    firstname TEXT NOT NULL,
+    lastname TEXT NOT NULL,
+    isAdmin BOOLEAN DEFAULT 0,
+    password TEXT NOT NULL
+    
+);
+ 
+CREATE TABLE IF NOT EXISTS done (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    idTask TEXT NOT NULL,
+    idUser INTEGER NOT NULL,
+    comment TEXT,
+    timeDone CURRENT_TIMESTAMP,
+    FOREIGN KEY(idUser) REFERENCES user(id),
+    FOREIGN KEY(idTask) REFERENCES task(id)
+);
